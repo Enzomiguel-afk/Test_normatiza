@@ -2,7 +2,6 @@
 
 [Português](#português) | [English](#english)
 
-## Português
 
 Testes automatizados do [Normatiza](https://normatizabrasil.com), um editor online que formata trabalhos acadêmicos nas normas ABNT, APA e outras.
 
@@ -44,10 +43,6 @@ Para ver o navegador abrindo e clicando:
 ```bash
 python -m pytest test_normatiza.py --headed --slowmo 400
 ```
-
-### Observação
-
-Os testes usam o site real. Quatro deles criam um documento, que é apagado no final, mesmo se o teste falhar.
 
 ## English
 
