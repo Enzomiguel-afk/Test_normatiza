@@ -86,7 +86,3 @@ To see the browser open and click:
 ```bash
 python -m pytest test_normatiza.py --headed --slowmo 400
 ```
-
-### Note
-
-The tests use the real website. Four of them create a document, which is deleted at the end, even if the test fails.
